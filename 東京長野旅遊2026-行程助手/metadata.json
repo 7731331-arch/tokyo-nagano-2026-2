@@ -1,0 +1,6 @@
+{
+  "name": "東京長野旅遊2026 行程助手",
+  "description": "專為2026東京及長野九天八夜之旅設計的無印風極簡 PWA 行程與記帳助手",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
